@@ -15,7 +15,9 @@
 
 <p align="center">
   <strong> "Sonder" (The Dictionary of Obscure Sorrows) é perceber que cada pessoa ao seu redor vive uma vida tão cheia quanto a sua. </strong><br>
-   
+  </p>
+
+   <p align="center">
    A SonderK é o que a gente faz quando leva isso a sério: tecnologia que chega em quem precisa
 </p>
   
