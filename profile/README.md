@@ -5,7 +5,7 @@
 <h1 align="center">SonderK</h1>
 
 <p align="center">
-  <strong>T"Sonder" (The Dictionary of Obscure Sorrows) é perceber que cada pessoa ao seu redor vive uma vida tão cheia quanto a sua. A SonderK é o que a gente faz quando leva isso a sério: tecnologia que chega em quem precisa </strong><br>
+  <strong>"Sonder" (The Dictionary of Obscure Sorrows) é perceber que cada pessoa ao seu redor vive uma vida tão cheia quanto a sua. A SonderK é o que a gente faz quando leva isso a sério: tecnologia que chega em quem precisa </strong><br>
   Equipe de Engenharia de Software da FIAP criando soluções simples, acessíveis e com impacto real.
 </p>
 
